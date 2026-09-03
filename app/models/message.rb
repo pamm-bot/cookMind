@@ -13,7 +13,9 @@ class Message < ApplicationRecord
 
   # si l'utilisateur a déjà 10 messages alors une erreur est ajoutée et le message n'est pas sauvevegardé
   def user_message_limit
+    return if chat.nil?
     return unless chat.messages.where(role: "user").count >= MAX_USER_MESSAGES
+
     errors.add(:content, "You can only send #{MAX_USER_MESSAGES} messages per chat.")
   end
 

@@ -1,5 +1,7 @@
 # CookMind
 
+[![CI](https://github.com/pamm-bot/cookMind/actions/workflows/ci.yml/badge.svg)](https://github.com/pamm-bot/cookMind/actions/workflows/ci.yml)
+
 [English](README.md) · **Français**
 
 Un assistant de recettes basé sur l'IA : on lui dit ce qu'on a dans sa cuisine
@@ -46,6 +48,17 @@ Les appels à l'IA demandent un token ayant accès à GitHub Models, lu depuis
 `ENV["GITHUB_TOKEN"]` (voir `config/initializers/ruby_llm.rb`). Sans lui, le
 reste de l'application fonctionne ; seule la génération de recettes est
 désactivée.
+
+## Tests
+
+```bash
+bin/rails test        # tests des modèles et contrôleurs
+bundle exec rubocop   # style
+```
+
+Les deux s'exécutent à chaque push et pull request via GitHub Actions. Les
+tests de modèles couvrent les associations, les validations de recette et la
+limite de 10 messages utilisateur par chat.
 
 ## Remarques
 
