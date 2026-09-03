@@ -14,6 +14,12 @@ interface that streams the answer in as it's written.
 > I did most of the build (chat flow, AI integration, profiles) alongside
 > [@farzana2325](https://github.com/farzana2325) and Lilian Sejean.
 
+## Screenshots
+
+| Landing page | Recipe chat |
+|---|---|
+| [![Landing page: what's in your fridge, and the three steps](docs/screenshots/home.png)](docs/screenshots/home.png) | [![A chat where the assistant replies with a formatted recipe](docs/screenshots/chat.png)](docs/screenshots/chat.png) |
+
 ## How it works
 
 1. **Sign up** and fill in your profile — the ingredients you have on hand

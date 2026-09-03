@@ -15,6 +15,12 @@ suite — dans une interface de chat où la réponse s'affiche au fil de l'écri
 > intégration de l'IA, profils) aux côtés de
 > [@farzana2325](https://github.com/farzana2325) et de Lilian Sejean.
 
+## Captures d'écran
+
+| Page d'accueil | Chat de recettes |
+|---|---|
+| [![Page d'accueil : ce qu'il y a dans le frigo, et les trois étapes](docs/screenshots/home.png)](docs/screenshots/home.png) | [![Un chat où l'assistant répond avec une recette formatée](docs/screenshots/chat.png)](docs/screenshots/chat.png) |
+
 ## Comment ça marche
 
 1. **Inscription** et remplissage du profil — les ingrédients dont on dispose
